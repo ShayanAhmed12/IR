@@ -1,0 +1,10 @@
+{
+  "docs_dir": "Trump Speechs",
+  "stopwords_file": "Stopword-List.txt",
+  "index_file": "indexes.pkl",
+  "gold_file": "Querry List.txt",
+  "dictionary_output_file": "dictionary_list.txt",
+  "postings_output_file": "postings_list.txt",
+  "use_stemming": true,
+  "enforce_max_three_terms": false
+}
